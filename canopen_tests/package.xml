@@ -26,8 +26,6 @@
   <exec_depend>canopen_fake_slaves</exec_depend>
   <exec_depend>canopen_ros2_controllers</exec_depend>
 
-  <test_depend>ament_lint_auto</test_depend>
-
   <export>
     <build_type>ament_cmake</build_type>
   </export>
